@@ -7,7 +7,7 @@
 <div align="center">
 
 <!-- Replace with your OC artwork -->
-<img src="assets/vivian-oc.png" width="180" alt="Vivian The Cat OC"/>
+<img src="assets/vivian-oc.gif" width="180" alt="Vivian The Cat OC"/>
 
 # ♡ Vivian The Cat ♡
 
