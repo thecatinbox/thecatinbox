@@ -56,19 +56,23 @@ or experimenting with new technologies.
 
 # 🎮 My Game Collection
 
-*A collection of worlds, characters, experiments and adventures I've helped create.*
+*A collection of games I've helped create, from collaborative indie projects to personal Game Jam experiments.*
 
 ## ⭐ Collaborative Game Projects
 
-### 🚀 Star Apprentice
+### 🚀 Star Apprentice: Magical Murder Mystery
 
 **Studio:** [Will-o-Works](https://will-o-works.com/)
 
-A magical game project from the Star Apprentice series.
+[![Steam](https://img.shields.io/badge/Steam-Play%20the%20Game-171a21?style=flat&logo=steam&logoColor=white)](https://store.steampowered.com/app/1632770/Star_Apprentice_Magical_Murder_Mystery/)
 
-🔗 [Visit Will-o-Works](https://will-o-works.com/)
+**Roles:** Programmer · Game Designer
 
-**My Contribution:** To be added.
+**Tech:** Godot · GDScript
+
+- Designed and programmed levels for the bullet hell gameplay sections.
+- Implemented gameplay mechanics and level logic using GDScript.
+- Worked on the design and implementation of bullet hell encounters.
 
 ---
 
@@ -76,12 +80,15 @@ A magical game project from the Star Apprentice series.
 
 **Studio:** [Sprinkle Studios](https://sprinkle-studios.itch.io/)
 
-A cute and relaxing turn-based JRPG where a donut critic
-travels around the world criticizing pastries!
+[![itch.io](https://img.shields.io/badge/itch.io-Visit%20Studio-FA5C5C?style=flat&logo=itch.io&logoColor=white)](https://sprinkle-studios.itch.io/)
 
-🎮 [Play on itch.io](https://sprinkle-studios.itch.io/donut-be-so-critical)
+**Roles:** Project Lead · Game Artist · Programmer
 
-**My Contribution:** To be added.
+**Tech:** Unity · C++
+
+- Led the project and coordinated the development process.
+- Created game art and visual assets.
+- Contributed to gameplay programming and implementation.
 
 ---
 
@@ -89,12 +96,13 @@ travels around the world criticizing pastries!
 
 **Team:** [STAB Creations](https://stabcreations.weebly.com/)
 
-A collection of fangame projects inspired by
-the challenging platforming game series.
+**Roles:** Game Designer · Programmer
 
-🔗 [Visit STAB Creations](https://stabcreations.weebly.com/)
+**Tech:** GameMaker 8.0 · GameMaker Studio 2
 
-**My Contribution:** To be added.
+- Designed and implemented super cool visual effects.
+- Created bullet patterns and challenging bullet hell encounters.
+- Designed bosses and their attack patterns.
 
 ---
 
