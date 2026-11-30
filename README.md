@@ -13,7 +13,7 @@
 
 ### 🎮 Game Developer · 💻 Software Engineer · ✨ Creator
 
-<img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=600&size=21&duration=3000&pause=1000&color=DB8FB8&center=true&vCenter=true&width=650&lines=Welcome+to+my+little+corner!+%E2%99%A1;Making+games+since+junior+high+school;Turning+ideas+into+playable+worlds;Building+software+with+curiosity+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=600&size=21&duration=3000&pause=1000&color=DB8FB8&center=true&vCenter=true&width=650&lines=Welcome+to+my+little+corner!+%E2%99%A1;Making+games+with+love+and+passion;Turning+ideas+into+playable+worlds;Building+software+with+curiosity+%E2%9C%A8" />
 
 <p>
   <a href="https://thecatinbox.itch.io/">
